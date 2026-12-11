@@ -1,2 +1,1 @@
-# jizhang
-tg记账机器人Windows版本
+WhatsApp网页版自动翻译和更新
